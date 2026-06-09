@@ -1,2 +1,0 @@
-//String publishableKey = "pk_test_51TcIffQ9MZY8dQv7XaDFp3iu7rhExg0wCo24Ha06QDkPbhBg2uBuTcCSWNHTOTZ5AGFGdkrue98WWSSv4D7QHNEO00Z6d3I7MI";
-//String secretKey = "sk_test_51TcIffQ9MZY8dQv7RoSBvH74dA5GBQ5y74nxg7YNXvQW399Wq0vNPTxO92Rtxncr4CW2gD0SCweGg0tnvpuKb9bq00iD11bUhP";
